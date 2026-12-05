@@ -3,12 +3,12 @@ class ApiEndpoints {
 
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://192.168.1.101:5000/api/v1',
+    defaultValue: 'https://salon-booking-backend-rho.vercel.app/api/v1',
   );
 
   static const String _envWebsiteUrl = String.fromEnvironment(
     'WEBSITE_URL',
-    defaultValue: '',
+    defaultValue: 'https://salon-booking-website-six.vercel.app',
   );
 
   static String get socketUrl =>
